@@ -6,4 +6,11 @@ An IT team has fallen behind, and you have a month to help it recover. Where do 
 
 **[Find The 30-Day IT Reset on Amazon](https://www.amazon.com/s?k=The+30-Day+IT+Reset)** · Title search until the paperback has a product page.
 
-The editable Excel workbook and Word client forms are being added here. No GitHub account or Folio installation will be required.
+## Download the editable templates
+
+**[Download both templates (ZIP)](IT-Reset-Reader-Templates.zip?raw=true)**
+
+- [Excel workbook](IT-Reset-Template-Workbook.xlsx?raw=true): start with the index, then use **Find by day** to find the relevant records.
+- [Word client forms](IT-Reset-Client-Forms.docx?raw=true): editable client-facing forms for decisions, handover, acceptance and follow-up.
+
+No GitHub account or Folio installation is needed. Sample records are fictional. Save a separate copy for each engagement and store real client data in the customer's approved location.
